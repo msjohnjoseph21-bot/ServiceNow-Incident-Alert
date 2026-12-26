@@ -1,3 +1,4 @@
+
 # ServiceNow Incident Alert
 
 A Python-based desktop notification tool that monitors unread ServiceNow incident emails through Microsoft Outlook.
@@ -34,3 +35,6 @@ python incident_alert.py
 
 ## Disclaimer
 This project is intended for educational purposes. No confidential or organization-specific information is included.
+
+# ServiceNow-Incident-Alert
+A Python-based desktop notification tool for monitoring ServiceNow incident emails through Microsoft Outlook.
