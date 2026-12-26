@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Configuration and sensitive data
+.env
+config.txt
+config.json
+*.log
+*.eml
+*.msg
+
+# Windows
+Thumbs.db
